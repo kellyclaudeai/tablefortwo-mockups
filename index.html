@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mervi - iOS Mockups Gallery</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'SF Pro Display', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        header {
+            text-align: center;
+            color: #fff;
+            margin-bottom: 60px;
+        }
+        
+        .logo {
+            font-size: 56px;
+            font-weight: 800;
+            margin-bottom: 16px;
+            letter-spacing: -2px;
+        }
+        
+        .tagline {
+            font-size: 20px;
+            opacity: 0.95;
+            margin-bottom: 8px;
+        }
+        
+        .subtitle {
+            font-size: 16px;
+            opacity: 0.8;
+        }
+        
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 32px;
+            margin-bottom: 60px;
+        }
+        
+        .mockup-card {
+            background: #fff;
+            border-radius: 24px;
+            padding: 32px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+            transition: transform 0.3s, box-shadow 0.3s;
+            cursor: pointer;
+        }
+        
+        .mockup-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+        
+        .mockup-icon {
+            font-size: 64px;
+            margin-bottom: 20px;
+            display: block;
+        }
+        
+        .mockup-title {
+            font-size: 24px;
+            font-weight: 700;
+            color: #1A1A1A;
+            margin-bottom: 12px;
+        }
+        
+        .mockup-description {
+            font-size: 16px;
+            color: #95A5A6;
+            line-height: 1.6;
+            margin-bottom: 24px;
+        }
+        
+        .mockup-features {
+            list-style: none;
+            margin-bottom: 24px;
+        }
+        
+        .mockup-features li {
+            font-size: 14px;
+            color: #666;
+            padding: 8px 0;
+            border-bottom: 1px solid #f0f0f0;
+        }
+        
+        .mockup-features li:last-child {
+            border-bottom: none;
+        }
+        
+        .mockup-features li::before {
+            content: "✓ ";
+            color: #4ECDC4;
+            font-weight: 700;
+            margin-right: 8px;
+        }
+        
+        .view-button {
+            display: block;
+            background: linear-gradient(135deg, #FF6B6B 0%, #4ECDC4 100%);
+            color: #fff;
+            text-decoration: none;
+            padding: 16px 24px;
+            border-radius: 12px;
+            text-align: center;
+            font-weight: 600;
+            font-size: 16px;
+            transition: transform 0.2s;
+        }
+        
+        .view-button:hover {
+            transform: scale(1.05);
+        }
+        
+        .info-section {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 24px;
+            padding: 40px;
+            margin-bottom: 32px;
+        }
+        
+        .info-section h2 {
+            font-size: 28px;
+            font-weight: 700;
+            color: #1A1A1A;
+            margin-bottom: 16px;
+        }
+        
+        .info-section p {
+            font-size: 16px;
+            color: #666;
+            line-height: 1.8;
+            margin-bottom: 16px;
+        }
+        
+        .info-section ul {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .info-section li {
+            font-size: 16px;
+            color: #666;
+            padding: 12px 0;
+            padding-left: 32px;
+            position: relative;
+        }
+        
+        .info-section li::before {
+            content: "→";
+            position: absolute;
+            left: 0;
+            color: #FF6B6B;
+            font-weight: 700;
+        }
+        
+        .tech-stack {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 24px;
+        }
+        
+        .tech-badge {
+            background: #f5f5f5;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: 600;
+            color: #666;
+        }
+        
+        footer {
+            text-align: center;
+            color: #fff;
+            opacity: 0.8;
+            margin-top: 60px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">Mervi</div>
+            <div class="tagline">iOS Design Mockups</div>
+            <div class="subtitle">Production-Quality Interactive Prototypes</div>
+        </header>
+        
+        <div class="info-section">
+            <h2>📱 About These Mockups</h2>
+            <p>These are pixel-perfect, interactive iOS mockups built with HTML/CSS/JavaScript. They demonstrate the actual user experience, interactions, and animations described in the UX specification.</p>
+            <p><strong>Key Features:</strong></p>
+            <ul>
+                <li>Fully responsive iPhone frame (390×844px)</li>
+                <li>Interactive gestures (swipe, tap, drag)</li>
+                <li>iOS-native styling (SF Pro font, iOS colors, shadows)</li>
+                <li>Animated transitions and micro-interactions</li>
+                <li>Works on desktop (mouse) and mobile (touch)</li>
+            </ul>
+            
+            <div class="tech-stack">
+                <span class="tech-badge">HTML5</span>
+                <span class="tech-badge">CSS3 Animations</span>
+                <span class="tech-badge">Vanilla JavaScript</span>
+                <span class="tech-badge">iOS HIG Compliant</span>
+                <span class="tech-badge">Touch Events</span>
+                <span class="tech-badge">Responsive Design</span>
+            </div>
+        </div>
+        
+        <div class="grid">
+            <!-- Mockup 1: Couple Pairing -->
+            <div class="mockup-card">
+                <span class="mockup-icon">👫</span>
+                <h3 class="mockup-title">Couple Pairing Flow</h3>
+                <p class="mockup-description">Complete onboarding experience from splash screen to partner pairing with deep link invite.</p>
+                <ul class="mockup-features">
+                    <li>Animated splash screen</li>
+                    <li>Welcome with hero illustration</li>
+                    <li>Name entry with validation</li>
+                    <li>Partner type selection</li>
+                    <li>Waiting state with loading animation</li>
+                </ul>
+                <a href="01-couple-pairing.html" class="view-button">View Mockup →</a>
+            </div>
+            
+            <!-- Mockup 2: Wishlist -->
+            <div class="mockup-card">
+                <span class="mockup-icon">📝</span>
+                <h3 class="mockup-title">Wishlist Screen</h3>
+                <p class="mockup-description">Main app screen with restaurant cards, filters, and swipe-to-delete interactions.</p>
+                <ul class="mockup-features">
+                    <li>Swipeable restaurant cards</li>
+                    <li>Filter chips (All, Mine, Partner, Mutual)</li>
+                    <li>Swipe-to-delete with undo toast</li>
+                    <li>Mutual save badges</li>
+                    <li>Tab bar navigation</li>
+                </ul>
+                <a href="02-wishlist.html" class="view-button">View Mockup →</a>
+            </div>
+            
+            <!-- Mockup 3: Decision Session -->
+            <div class="mockup-card">
+                <span class="mockup-icon">🎴</span>
+                <h3 class="mockup-title">Decision Session (Swipe)</h3>
+                <p class="mockup-description">Core feature: Tinder-style card swipe interface with real-time vote feedback and stacked cards.</p>
+                <ul class="mockup-features">
+                    <li>Draggable card stack (3 cards deep)</li>
+                    <li>Swipe gestures (left/right)</li>
+                    <li>Real-time vote overlays (✓/✗)</li>
+                    <li>Progress indicator (5/12)</li>
+                    <li>Haptic feedback simulation</li>
+                </ul>
+                <a href="03-decision-session.html" class="view-button">View Mockup →</a>
+            </div>
+            
+            <!-- Mockup 4: Match Reveal -->
+            <div class="mockup-card">
+                <span class="mockup-icon">🎉</span>
+                <h3 class="mockup-title">Match Reveal</h3>
+                <p class="mockup-description">Emotional celebration screen with animated confetti and ranked match results.</p>
+                <ul class="mockup-features">
+                    <li>Celebration header with confetti</li>
+                    <li>Staggered card fade-in animation</li>
+                    <li>Mutual save badges</li>
+                    <li>Zero-match fallback screen</li>
+                    <li>"Pick One" randomizer</li>
+                </ul>
+                <a href="04-match-reveal.html" class="view-button">View Mockup →</a>
+            </div>
+        </div>
+        
+        <div class="info-section">
+            <h2>🎨 Design Specifications</h2>
+            <p><strong>Visual Language:</strong></p>
+            <ul>
+                <li><strong>Colors:</strong> Coral (#FF6B6B), Mint (#4ECDC4), Warm Gray (#95A5A6)</li>
+                <li><strong>Typography:</strong> SF Pro Display (headers), SF Pro Text (body)</li>
+                <li><strong>Spacing:</strong> 8px grid system (8, 16, 24, 32, 48, 64px)</li>
+                <li><strong>Corner Radius:</strong> 16px (cards), 24px (modals), 8px (buttons)</li>
+                <li><strong>Shadows:</strong> iOS-style elevation (0-8px blur, subtle)</li>
+            </ul>
+            
+            <p><strong>Interaction Patterns:</strong></p>
+            <ul>
+                <li>Swipe threshold: 30% of screen width (~100px)</li>
+                <li>Button scale on tap: 0.95 (10% reduction)</li>
+                <li>Animation timing: 0.3s ease-out (standard), 0.1s for micro-interactions</li>
+                <li>Haptic feedback: Light impact on swipe, medium on delete</li>
+            </ul>
+        </div>
+        
+        <div class="info-section">
+            <h2>🛠️ For Developers</h2>
+            <p>These mockups are designed to serve as:</p>
+            <ul>
+                <li><strong>Visual Reference:</strong> Pixel-perfect implementation guide</li>
+                <li><strong>Interaction Specs:</strong> All gestures, animations, and timing documented in code</li>
+                <li><strong>Edge Case Examples:</strong> Validation, empty states, loading states</li>
+                <li><strong>iOS HIG Compliance:</strong> Follows Apple Human Interface Guidelines</li>
+            </ul>
+            
+            <p><strong>Implementation Notes:</strong></p>
+            <ul>
+                <li>Use SwiftUI for iOS (these mockups translate directly to SwiftUI views)</li>
+                <li>SF Pro font is built into iOS (no custom fonts needed)</li>
+                <li>All colors and spacings use 8px grid (easy to translate to Swift constants)</li>
+                <li>Touch events map to UIGestureRecognizer or SwiftUI .gesture()</li>
+            </ul>
+        </div>
+        
+        <footer>
+            <p>Mervi UX Mockups · Created by Sally (UX Designer) · 2026-02-28</p>
+            <p>See <code>ux-spec.md</code> for complete design documentation</p>
+        </footer>
+    </div>
+</body>
+</html>
